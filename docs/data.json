@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:09:59+00:00",
+ "updated": "2026-12-10T19:57:30+00:00",
  "handles": {
   "tiktok": "spacefactswow",
   "youtube": "spacefactswow",
@@ -1933,6 +1933,20 @@
    "youtube": {
     "f": 796,
     "v": 556452
+   },
+   "instagram": {
+    "f": null
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "tiktok": {
+    "f": 3242,
+    "l": 15892
+   },
+   "youtube": {
+    "f": 797,
+    "v": 557770
    },
    "instagram": {
     "f": null
